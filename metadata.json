@@ -1,0 +1,6 @@
+{
+  "name": "The Eaten Cafe",
+  "description": "A beautiful website for The Eaten Cafe featuring an online menu, Uber Eats integration, and Google reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
